@@ -1,0 +1,13 @@
+# Sensitive default basic things we should take care of not finish in our repo.
+*.log
+*.env
+/.idea
+/.vagrant
+/.DS_Store
+
+# Hook structure and deployment secrets, etc...
+git-webhook-*.php
+/hooks/
+/secrets/
+/private.key
+*.pem
