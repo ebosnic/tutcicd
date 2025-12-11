@@ -55,8 +55,7 @@ html,body{height:100%;margin:0;background:var(--bg);color:var(--text)}
 code{background:#f3f4f6;padding:0.15rem 0.35rem;border-radius:4px;font-family:monospace;font-size:0.95em}
 pre{background:#0b1220;color:#e6eefc;padding:0.8rem;border-radius:6px;overflow:auto}
 
-/* Basic styling to integrate with your existing design */
-
+/* Basic styling to integrate contact*/
 .contact-form {
     display: flex;
     flex-direction: column;
