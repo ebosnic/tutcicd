@@ -3,7 +3,7 @@ declare(strict_types=1);
 ?>
 <article class="page page-about">
   <h1>About this tutorial</h1>
-  <p>This tiny site is intentionally simple so the CI/CD flow is easy to show on-screen while you record. No frameworks, no build step — plain PHP and CSS.</p>
+  <p>This tiny site is intentionally simple so the CI/CD flow is easy to show on-screen while you record. No frameworks, no build step, plain PHP and CSS.</p>
 
   <h2>Hosting topology (example)</h2>
   <ol>
